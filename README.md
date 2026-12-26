@@ -15,7 +15,7 @@ Toda reescrita vem com um relatório: o que mudou e por quê, as medidas de ante
 
 ## Como usar
 
-Depois de instalar o plugin, peça em português comum. Por exemplo:
+Com o plugin ativo, peça em português comum. Por exemplo:
 
 - "Simplifique este ofício para o cidadão entender."
 - "Este aviso de cobrança está claro? O que você mudaria?"
@@ -26,7 +26,7 @@ Depois de instalar o plugin, peça em português comum. Por exemplo:
 Nada. O plugin é feito só de instruções em texto: uma skill (`skills/linguagem-simples`) com quatro arquivos de referência.
 
 - Não tem scripts, programas, hooks, servidores MCP nem comandos.
-- Não acessa a internet, não envia dados a lugar nenhum e não instala nada.
+- Não acessa a internet, não envia dados a lugar nenhum e não acrescenta nenhum programa ao computador.
 - Não lê nem grava arquivos por conta própria. Quem lê o texto que você fornece e escreve a versão nova é o Claude, na sua sessão.
 
 Para contar palavras e frases com exatidão, a skill orienta o Claude a usar a ferramenta de execução de código da sua sessão, se houver uma. Sem essa ferramenta, a contagem é feita frase por frase, e o relatório diz como foi feita.
@@ -80,6 +80,6 @@ MIT. Veja o arquivo `LICENSE`.
 
 A Claude plugin that rewrites and reviews Brazilian Portuguese texts in plain language, following the writing techniques listed in Article 5 of Brazilian Federal Law 15.263/2025 (National Plain Language Policy).
 
-It contains one skill and its reference files, all plain text: the writing techniques, a glossary of hard terms with plainer alternatives, readability targets, and a step-by-step fidelity checklist that makes Claude confirm every amount, date, time, number, e-mail address and link from the original text is still present in the rewrite, and that nothing was added. The plugin ships no scripts, hooks, commands or MCP servers, makes no network requests and installs nothing.
+It contains one skill and its reference files, all plain text: the writing techniques, a glossary of hard terms with plainer alternatives, readability targets, and a step-by-step fidelity checklist that makes Claude confirm every amount, date, time, number, e-mail address and link from the original text is still present in the rewrite, and that nothing was added. The plugin ships no scripts, hooks, commands or MCP servers, makes no network requests and adds no software to the computer.
 
 Privacy: the plugin collects, stores and transmits no data. Support and security reports: https://github.com/cacongithub/linguagem-simples/issues
