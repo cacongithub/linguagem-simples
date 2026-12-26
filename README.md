@@ -53,6 +53,19 @@ O glossário de termos difíceis está em `skills/linguagem-simples/references/g
 - A lei pede testar o texto com o público. Isso continua sendo trabalho de pessoas.
 - O plugin não dá orientação jurídica.
 
+## Privacidade
+
+O plugin não coleta, não guarda e não envia nenhum dado. Ele não tem servidor, conector nem código próprio. Os textos que você fornece são lidos pelo Claude na sua própria sessão, sob os termos e a política de privacidade do serviço Claude que você já usa. Nada chega ao autor do plugin.
+
+## Problemas comuns e suporte
+
+- **A skill não foi usada.** Peça de forma explícita: "reescreva em linguagem simples" ou "avalie a clareza deste texto".
+- **O relatório veio sem medidas.** Acontece quando o Claude não consegue contar com segurança. Peça "conte as palavras por frase do original e da versão nova".
+- **A versão nova mudou ou perdeu um dado.** Diga qual ("o prazo de 30 dias sumiu") e peça para conferir de novo contra o original. Depois, conte o caso em uma issue, para a skill melhorar.
+- **O texto ficou informal demais para o seu órgão.** Diga o tratamento que prefere ("use o senhor, a senhora") ou cole um trecho do seu guia de estilo.
+
+Dúvidas, erros e relatos de segurança: abra uma issue em https://github.com/cacongithub/linguagem-simples/issues.
+
 ## Testes
 
 Os casos de avaliação da skill estão na pasta `evals/`: quatro tarefas (reescrever uma notificação de corte de água, simplificar uma cláusula de contrato, avaliar um comunicado escolar e escrever um aviso do zero), cada uma com os critérios de correção.
@@ -68,3 +81,5 @@ MIT. Veja o arquivo `LICENSE`.
 A Claude plugin that rewrites and reviews Brazilian Portuguese texts in plain language, following the writing techniques listed in Article 5 of Brazilian Federal Law 15.263/2025 (National Plain Language Policy).
 
 It contains one skill and its reference files, all plain text: the writing techniques, a glossary of hard terms with plainer alternatives, readability targets, and a step-by-step fidelity checklist that makes Claude confirm every amount, date, time, number, e-mail address and link from the original text is still present in the rewrite, and that nothing was added. The plugin ships no scripts, hooks, commands or MCP servers, makes no network requests and installs nothing.
+
+Privacy: the plugin collects, stores and transmits no data. Support and security reports: https://github.com/cacongithub/linguagem-simples/issues
