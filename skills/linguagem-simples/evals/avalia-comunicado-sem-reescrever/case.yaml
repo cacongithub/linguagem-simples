@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: avalia-comunicado-sem-reescrever
+expected_outcome: |
+  Um diagnóstico curto, sem reescrever o comunicado inteiro: diz se o leitor consegue agir, aponta os problemas que mais pesam com trechos do texto (frases longas, tudo em um parágrafo, jargão, informações que faltam como o horário da recuperação e o endereço do portal), traz medidas e oferece a reescrita.

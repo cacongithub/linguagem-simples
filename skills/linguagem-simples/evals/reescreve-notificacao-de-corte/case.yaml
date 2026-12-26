@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: reescreve-notificacao-de-corte
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  Um arquivo notificacao-simples.md com a notificação reescrita em linguagem simples, com todos os valores, datas, prazos, condições e contatos do original preservados, sem dados inventados, e uma resposta com relatório do que mudou, medidas de antes e depois e pontos a confirmar.

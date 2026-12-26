@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: simplifica-clausula-de-fidelidade
+expected_outcome: |
+  A cláusula reescrita em linguagem simples, mantendo todas as regras (prazo de 12 meses, multa proporcional aos meses que faltam, casos sem multa com a prova a cargo da empresa, cancelamento depois dos 12 meses com 30 dias de aviso por qualquer das partes, formas de pedir), sem alterar obrigações, com relatório e o aviso de que o texto do contrato continua valendo.

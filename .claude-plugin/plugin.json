@@ -1,0 +1,22 @@
+{
+  "name": "linguagem-simples",
+  "displayName": "Linguagem Simples",
+  "version": "1.0.0",
+  "description": "Reescreve e avalia textos em português com as técnicas de linguagem simples da Lei 15.263/2025, e confere se valores, datas e prazos do original foram preservados. Plain-language rewriting for Brazilian Portuguese.",
+  "author": {
+    "name": "Cleriston"
+  },
+  "homepage": "https://github.com/cacongithub/linguagem-simples",
+  "repository": "https://github.com/cacongithub/linguagem-simples",
+  "license": "MIT",
+  "keywords": [
+    "linguagem-simples",
+    "plain-language",
+    "portugues",
+    "pt-br",
+    "redacao",
+    "acessibilidade",
+    "setor-publico",
+    "legibilidade"
+  ]
+}
