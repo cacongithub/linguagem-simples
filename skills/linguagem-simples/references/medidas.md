@@ -11,16 +11,16 @@ Dois roteiros: medir a clareza (antes e depois) e conferir se a versão nova diz
 | Parágrafos com mais de 100 palavras | nenhum |
 | Termos difíceis (jargão, juridiquês, estrangeirismo, enchimento) | nenhum |
 | Siglas pouco conhecidas sem o nome completo antes | nenhuma |
-| Frases em voz passiva | até 10% das frases |
-| Índice de leitura (opcional, veja abaixo) | 50 ou mais |
 
 Meta é guia. Um nome oficial comprido ou um termo jurídico que precisa ficar justificam passar da meta; explique no relatório.
+
+Só as três primeiras linhas viram número no relatório, porque são as que duas pessoas contando separadas chegam ao mesmo resultado. Termos difíceis e siglas se informam pelo nome, em lista, não por quantidade. Voz passiva, frases intercaladas e substantivos no lugar de verbos se corrigem ao reescrever, mas não se contam: a contagem varia demais conforme quem conta.
 
 ### O que conta como frase
 
 - Uma frase termina em ponto final, ponto de interrogação ou ponto de exclamação.
 - Cada item de lista conta como uma frase (ou mais de uma, se tiver ponto no meio).
-- Títulos, subtítulos, cabeçalho, endereço e assinatura não entram na conta.
+- Títulos, subtítulos, cabeçalho, endereço, assinatura e linhas de demonstrativo ou de tabela (como "Setembro/2026 – vencimento 15/10/2026 – R$ 184,25") não entram na conta.
 - Não é fim de frase: ponto de abreviatura ("art.", "nº", "Sr.", "Dra.", "Av."), ponto dentro de número ("1.200", "R$ 1.350,00"), numeração de cláusula no começo da linha ("12.1."), ponto de site ou de e-mail.
 
 ### O que conta como palavra
@@ -30,18 +30,9 @@ Meta é guia. Um nome oficial comprido ou um termo jurídico que precisa ficar j
 
 ### Termos difíceis e siglas
 
-- Conte cada ocorrência de um termo de `glossario.md` e de qualquer outra palavra que o leitor comum não usa.
-- Sigla conta como problema quando é pouco conhecida e aparece sem o nome completo antes. CPF, CNPJ, CEP, RG, SUS, INSS, IPTU em texto de prefeitura e siglas de estados não precisam de explicação.
-
-### Voz passiva
-
-Conte a frase como passiva quando ela tem "ser", "estar" ou "ficar" conjugado seguido de particípio ("foi constatado", "será efetuada", "ficam notificados") ou verbo com "-se" que esconde quem faz ("dar-se-á", "procedeu-se à análise").
-
-### Índice de leitura (opcional)
-
-É o índice de Flesch adaptado ao português: 248,835, menos 1,015 vezes a média de palavras por frase, menos 84,6 vezes a média de sílabas por palavra. De 75 para cima o texto é muito fácil; de 50 a 75, fácil; de 25 a 50, difícil; abaixo de 25, muito difícil.
-
-Contar sílabas à mão dá erro. Informe o índice só se tiver calculado com uma ferramenta de execução de código (conte as sílabas pelos grupos de vogais de cada palavra, com ditongos valendo uma sílaba). Sem ferramenta, deixe o índice de fora.
+- Termo difícil é o que está em `glossario.md`. Se você apontar outra palavra que o leitor comum não usa, tudo bem, desde que a nomeie.
+- No relatório, liste os termos pelo nome ("adimplemento", "outrossim", "ensejará"). Não informe só uma quantidade: um número sem a lista não dá para conferir, e muda conforme o critério de quem conta.
+- Sigla conta como problema quando é pouco conhecida e aparece sem o nome completo antes. CPF, CNPJ, CEP, RG, SUS, INSS e siglas de estados não precisam de explicação.
 
 ### Como contar
 
@@ -50,6 +41,9 @@ Número errado é pior que número nenhum: a pessoa vai repetir esse número a u
 - **Com ferramenta de execução de código:** conte com ela. É rápido e exato. Aplique as regras acima para separar frases e palavras.
 - **Sem ferramenta:** conte frase por frase, anotando o número de palavras de cada uma nas suas anotações de trabalho, e só então some e divida. Em texto longo demais para isso (mais de umas 40 frases), meça um trecho representativo e diga qual.
 - Meça o original e a versão nova **do mesmo jeito**, senão a comparação não vale.
+- Informe sempre quantas frases contou ("5 de 8 frases têm mais de 25 palavras"). É o que permite a outra pessoa conferir.
+- A média é aproximada: o que conta como frase em um ofício com cabeçalho e demonstrativo tem margem. Apresente como "cerca de" e não use casas decimais para dar ar de precisão.
+- Não informe índices de leitura nem percentuais calculados por fórmula. Eles dependem de contar sílabas, e essa conta não sai igual duas vezes.
 - Diga no relatório, em uma linha, como contou. Não estime de olho e não arredonde para o lado que favorece a reescrita.
 
 ## 2. Conferência de fidelidade
@@ -102,5 +96,8 @@ E estes pares **não** são o mesmo item, embora pareçam:
 | entrada mínima de 20% | "entrada de 20%" (perdeu o "mínima") |
 | em até 6 parcelas | "em 6 parcelas" (perdeu o "até") |
 | até 48 horas após a comprovação do pagamento | "48 horas após o pagamento" (trocou o ponto de partida) |
+| 30 dias a contar do recebimento | "o prazo começa no dia em que você receber" (decidiu se o dia do recebimento entra na conta, e o original não decide); diga "em até 30 dias depois de receber este aviso" |
+
+Prazo no título segue a mesma regra: se o prazo depende de um ponto de partida, o título leva o ponto de partida junto ("pague em até 30 dias depois de receber este aviso") ou leva a data certa, se o original der uma.
 
 E-mails, links e telefones se copiam caractere por caractere. Não corrija um endereço que pareça errado: mantenha e leve para "Pontos a confirmar".

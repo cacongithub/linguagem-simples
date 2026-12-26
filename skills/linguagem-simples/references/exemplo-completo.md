@@ -110,10 +110,11 @@ Base legal: artigo 34 da Lei Municipal nº 2.150/2019. Referência: Ofício nº 
 
 | Medida | Original | Versão nova |
 |---|---|---|
-| Média de palavras por frase | 35,4 | 10,1 |
-| Frases com mais de 25 palavras | 3 | 0 |
-| Índice de leitura | 20,2 (muito difícil) | 67,8 (fácil) |
-| Termos difíceis | 15 | 0 |
+| Média de palavras por frase (aproximada) | cerca de 35 | cerca de 10 |
+| Frases com mais de 25 palavras | 3 de 7 | 0 de 18 |
+| Maior frase, em palavras | 80 | 16 |
+
+Termos difíceis que saíram: "Vossa Senhoria", "cientificar", "adimplemento", "outrossim", "missiva", "dirimir", "ajuizamento", "sob pena de", "informamos que", "sem mais para o momento", "renovamos nossos protestos".
 
 Medidas contadas com ferramenta de execução de código.
 

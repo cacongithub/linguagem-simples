@@ -49,16 +49,17 @@ Essas três respostas decidem a ordem do texto. Não pare para perguntar ao usu�
 
 ### 2. Meça o original
 
-Meça o texto antes de mexer nele: mostra onde ele pesa e dá o "antes" da comparação. As medidas principais:
+Meça o texto antes de mexer nele: mostra onde ele pesa e dá o "antes" da comparação. São três números e duas listas:
 
 - média de palavras por frase (meta: até 20);
-- frases com mais de 25 palavras (meta: nenhuma);
-- termos difíceis, pelo `references/glossario.md`: jargão, juridiquês, estrangeirismo e frases de enchimento (meta: nenhum);
-- siglas pouco conhecidas sem o nome completo antes (meta: nenhuma).
+- frases com mais de 25 palavras (meta: nenhuma), dizendo de quantas frases;
+- tamanho da maior frase;
+- os termos difíceis, pelo nome, conforme `references/glossario.md`: jargão, juridiquês, estrangeirismo e frases de enchimento;
+- as siglas pouco conhecidas que aparecem sem o nome completo.
 
-O que conta como frase e como palavra, as outras medidas e o índice de leitura estão em `references/medidas.md`; leia antes de contar pela primeira vez.
+O que conta como frase e como palavra está em `references/medidas.md`; leia antes de contar pela primeira vez.
 
-Número errado é pior que número nenhum, porque a pessoa vai repetir esse número adiante. Se você tem uma ferramenta de execução de código, conte com ela: é rápido e exato. Sem ela, conte frase por frase, anotando as palavras de cada uma, e só então faça a média. Não estime de olho e não invente números. Se não der para contar com segurança, diga no relatório que as medidas não foram calculadas.
+Número errado é pior que número nenhum, porque a pessoa vai repetir esse número adiante. Se você tem uma ferramenta de execução de código, conte com ela: é rápido e exato. Sem ela, conte frase por frase, anotando as palavras de cada uma, e só então faça a média. Não estime de olho, não invente números e não informe índices de leitura calculados por fórmula. Se não der para contar com segurança, diga no relatório que as medidas não foram calculadas.
 
 ### 3. Liste o que não pode mudar
 
@@ -134,16 +135,18 @@ Use sempre esta estrutura, nesta ordem:
 
 | Medida | Original | Versão nova |
 |---|---|---|
-| Média de palavras por frase | | |
+| Média de palavras por frase (aproximada) | | |
 | Frases com mais de 25 palavras | | |
-| Termos difíceis | | |
+| Maior frase, em palavras | | |
+
+Termos difíceis que saíram: [os termos, pelo nome]
 
 ## Pontos a confirmar
 
 - [só se houver: ambiguidades, informações que faltam, itens retirados, termos técnicos mantidos]
 ```
 
-- A tabela usa os números que você contou no passo 2 e no passo 5. Embaixo dela, diga em uma linha como contou (com ferramenta de código ou frase por frase). Se calculou o índice de leitura com código, acrescente a linha dele. Se não deu para contar com segurança, troque a tabela por uma frase dizendo que as medidas não foram calculadas.
+- A tabela usa os números que você contou no passo 2 e no passo 5, e só esses três. Na linha das frases longas, diga de quantas ("5 de 8"). Embaixo, liste pelo nome os termos difíceis que saíram e diga em uma linha como contou (com ferramenta de código ou frase por frase). Não acrescente outras medidas: uma quantidade de termos ou um índice de leitura não dá para conferir e muda conforme quem conta. Se não deu para contar com segurança, troque a tabela por uma frase dizendo que as medidas não foram calculadas.
 - "Pontos a confirmar" só aparece quando há algo a confirmar. Quando houver, é a parte mais importante da entrega: seja específico sobre o que a pessoa precisa decidir, e cite o trecho do texto a que cada ponto se refere, já que o texto em si não leva marcas.
 - Exemplo ou conta que você acrescentou aparece no texto com a palavra "Exemplo" e é citado em "O que mudou", para a pessoa saber que não veio do original.
 - Se o original veio em arquivo, grave a versão nova também em arquivo, ao lado do original, e mostre o relatório na conversa.
@@ -170,7 +173,7 @@ Entregue o texto e, depois dele, uma nota curta: o que você supôs, o que falta
 
 ## Arquivos desta skill
 
-- `references/medidas.md`: como contar frases e palavras, as metas, o índice de leitura e o roteiro de conferência de fidelidade, com os formatos que enganam.
+- `references/medidas.md`: como contar frases e palavras, as metas e o roteiro de conferência de fidelidade, com os formatos que enganam.
 - `references/glossario.md`: termos difíceis e a troca sugerida para cada um. Pode ser ampliado com os jargões da organização do usuário.
 - `references/tecnicas.md`: as 18 técnicas do artigo 5º da lei, com exemplos de antes e depois e os casos difíceis de fidelidade.
 - `references/exemplo-completo.md`: uma reescrita inteira, do ofício original à entrega no formato acima.

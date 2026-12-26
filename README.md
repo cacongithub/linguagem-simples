@@ -40,8 +40,8 @@ Para contar palavras e frases com exatidão, a skill orienta o Claude a usar a f
 | Parágrafos com mais de 100 palavras | nenhum |
 | Jargão, juridiquês, estrangeirismo e frases de enchimento | nenhum |
 | Siglas pouco conhecidas sem nome completo | nenhuma |
-| Voz passiva | até 10% das frases |
-| Índice de leitura (Flesch adaptado ao português), quando calculado com código | 50 ou mais |
+
+No relatório, só viram número as medidas que duas pessoas contando separadas chegam ao mesmo resultado: a média de palavras por frase, as frases longas e o tamanho da maior frase. Os termos difíceis aparecem pelo nome, em lista. A skill não informa índices de leitura calculados por fórmula.
 
 O glossário de termos difíceis está em `skills/linguagem-simples/references/glossario.md` e pode ser ampliado com os jargões da sua organização.
 
