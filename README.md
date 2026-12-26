@@ -72,7 +72,7 @@ MIT.
 
 ## English summary
 
-A Claude plugin that rewrites and reviews Brazilian Portuguese texts in plain language, following the writing techniques listed in Article 5 of Brazilian Federal Law 15.263/2025 (National Plain Language Policy).
+This plugin rewrites and reviews Brazilian Portuguese texts in plain language, following the writing techniques listed in Article 5 of Brazilian Federal Law 15.263/2025 (National Plain Language Policy).
 
 It is made of text only: one skill with its writing techniques, a glossary of hard terms with plainer alternatives, readability targets, and a fidelity checklist. With the checklist, Claude confirms that every amount, deadline, number and contact from the original text is still present in the rewrite, and that the rewrite brings no new facts.
 
