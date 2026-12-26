@@ -63,7 +63,7 @@ Prefira a palavra que a pessoa usa quando fala.
 | outrossim, ademais | além disso |
 | óbice | impedimento |
 
-O script lista os termos difíceis que encontrar, com sugestão. A sugestão é ponto de partida: confira se cabe na frase.
+A lista completa de termos difíceis, com a troca sugerida, está em `glossario.md`. A sugestão é ponto de partida: confira se cabe na frase.
 
 ## V. Termos técnicos e jargões
 

@@ -115,6 +115,8 @@ Base legal: artigo 34 da Lei Municipal nº 2.150/2019. Referência: Ofício nº 
 | Índice de leitura | 20,2 (muito difícil) | 67,8 (fácil) |
 | Termos difíceis | 15 | 0 |
 
+Medidas contadas com ferramenta de execução de código.
+
 ## Pontos a confirmar
 
 - **"guia de pagamento (DAM)":** o original usa a sigla DAM sem dizer o nome completo. Chamei de "guia de pagamento" e mantive a sigla, porque é ela que aparece no site. Se o nome oficial for "Documento de Arrecadação Municipal", vale escrever por extenso.

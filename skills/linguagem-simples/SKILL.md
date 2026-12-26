@@ -1,6 +1,6 @@
 ---
 name: linguagem-simples
-description: Reescreve e avalia textos em português para que qualquer pessoa entenda na primeira leitura, com as técnicas de linguagem simples da Lei 15.263/2025 (Política Nacional de Linguagem Simples). Use sempre que o usuário pedir para simplificar, deixar mais claro, desburocratizar, "traduzir do juridiquês", tornar acessível ou adaptar para o cidadão ou o cliente um ofício, edital, aviso, notificação, carta, contrato, termo de uso, comunicado, e-mail, portaria, regulamento, manual, bula ou página de serviço; quando pedir para avaliar a clareza ou a legibilidade de um texto; e quando for escrever do zero um texto para o público em geral, mesmo que ele não diga "linguagem simples". Traz um script que mede o texto e confere se valores, datas, prazos e contatos do original foram preservados. Plain-language rewriting and readability review for Brazilian Portuguese.
+description: Reescreve e avalia textos em português para que qualquer pessoa entenda na primeira leitura, com as técnicas de linguagem simples da Lei 15.263/2025 (Política Nacional de Linguagem Simples). Use sempre que o usuário pedir para simplificar, deixar mais claro, desburocratizar, "traduzir do juridiquês", tornar acessível ou adaptar para o cidadão ou o cliente um ofício, edital, aviso, notificação, carta, contrato, termo de uso, comunicado, e-mail, portaria, regulamento, manual, bula ou página de serviço; quando pedir para avaliar a clareza ou a legibilidade de um texto; e quando for escrever do zero um texto para o público em geral, mesmo que ele não diga "linguagem simples". Traz um roteiro de conferência para garantir que valores, datas, prazos e contatos do original foram preservados, as medidas de clareza e um glossário de termos difíceis. Plain-language rewriting and readability review for Brazilian Portuguese.
 ---
 
 # Linguagem simples
@@ -49,19 +49,20 @@ Essas três respostas decidem a ordem do texto. Não pare para perguntar ao usu�
 
 ### 2. Meça o original
 
-Salve o original em um arquivo (se veio colado na conversa, grave em um arquivo temporário) e rode o script que acompanha esta skill, na pasta `scripts/` do diretório-base da skill:
+Meça o texto antes de mexer nele: mostra onde ele pesa e dá o "antes" da comparação. As medidas principais:
 
-```bash
-python3 <diretório da skill>/scripts/medir_texto.py analisar original.txt
-```
+- média de palavras por frase (meta: até 20);
+- frases com mais de 25 palavras (meta: nenhuma);
+- termos difíceis, pelo `references/glossario.md`: jargão, juridiquês, estrangeirismo e frases de enchimento (meta: nenhum);
+- siglas pouco conhecidas sem o nome completo antes (meta: nenhuma).
 
-Ele aceita `.txt`, `.md` e `.docx`, não usa internet e mostra: tamanho das frases, índice de leitura, voz passiva, termos difíceis com sugestão de troca e siglas sem nome completo. Use o resultado como mapa de onde o texto pesa. As medidas são aproximadas: elas apontam onde olhar, não substituem a sua leitura.
+O que conta como frase e como palavra, as outras medidas e o índice de leitura estão em `references/medidas.md`; leia antes de contar pela primeira vez.
 
-Se não for possível executar o script neste ambiente, siga adiante sem ele e diga no relatório que as medidas não foram calculadas. Não invente números.
+Número errado é pior que número nenhum, porque a pessoa vai repetir esse número adiante. Se você tem uma ferramenta de execução de código, conte com ela: é rápido e exato. Sem ela, conte frase por frase, anotando as palavras de cada uma, e só então faça a média. Não estime de olho e não invente números. Se não der para contar com segurança, diga no relatório que as medidas não foram calculadas.
 
 ### 3. Liste o que não pode mudar
 
-Anote os itens da regra de fidelidade que aparecem no texto: valores, datas, prazos, horários, endereços, contatos, condições ("desde que", "exceto", "somente se"), obrigações, consequências, base legal e números de identificação. Essa lista é o seu roteiro de conferência no passo 5.
+Antes de reescrever, copie para as suas anotações de trabalho cada item da regra de fidelidade que aparece no texto: valores, datas, prazos, horários, percentuais, endereços, contatos, condições ("desde que", "exceto", "somente se"), obrigações, consequências, base legal e números de identificação. Faça por escrito, um item por linha. Essa lista é o seu roteiro de conferência no passo 5; o modelo está em `references/medidas.md`.
 
 ### 4. Reescreva
 
@@ -99,23 +100,20 @@ Aplique as técnicas abaixo. Cada uma existe por um motivo; quando duas entrarem
 
 ### 5. Confira a versão nova contra o original
 
-Salve a versão nova em um arquivo e rode:
+Esta é a etapa que protege o usuário de publicar um erro. Faça por escrito, item por item; de cabeça, o item que falta é justamente o que não vem à memória.
 
-```bash
-python3 <diretório da skill>/scripts/medir_texto.py comparar original.txt novo.md
-```
+1. **Do original para a nova.** Procure na versão nova cada item da lista do passo 3. O normal para um item ausente é recolocar. Só aceite a ausência se o item for mesmo dispensável para o leitor, e registre isso no relatório.
+2. **Da nova para o original.** Faça o caminho inverso: para cada número, data, horário, contato ou fato concreto da versão nova, ache a origem no original. Sem origem, é informação inventada: retire. O exemplo ou a conta que você montou com dados do texto fica, rotulado como "Exemplo"; refaça a conta.
+3. **Força das obrigações.** Nenhuma obrigação pode virar opção, nem o contrário, e nenhuma consequência certa pode virar possibilidade: "ensejará a suspensão" é "vamos cortar", não "a água poderá ser cortada".
+4. **Condições e exceções.** Compare parágrafo a parágrafo e veja se algum "desde que", "exceto", "salvo" ou "somente se" ficou para trás. São as partes que mais somem, porque não são números.
 
-O script mostra o antes e depois das medidas e faz a conferência do conteúdo:
+Os formatos que enganam nessa conferência (data por extenso e em números, "em até 30 dias" que vira "em 30 dias", "entrada mínima" que vira "entrada") estão em `references/medidas.md`. Se você tem ferramenta de execução de código, use-a para tirar dos dois textos a lista de números, datas, e-mails e links e comparar; a decisão sobre cada diferença continua sendo sua, lendo os textos.
 
-- **Itens do original ausentes na versão nova:** trate um por um. O normal é recolocar. Só aceite a ausência se o item for mesmo dispensável para o leitor, e registre isso no relatório.
-- **Itens que só existem na versão nova:** cada um precisa ter origem no original. Sem origem, é informação inventada: retire.
-- **Sinais de obrigação e permissão:** a contagem pode mudar, mas nenhuma obrigação pode virar opção, nem o contrário.
-
-Corrija e rode de novo até a conferência ficar limpa. Depois faça o que o script não faz:
+Corrija e confira de novo até não sobrar diferença sem explicação. Depois:
 
 - Releia a versão nova como o leitor, sem olhar o original. Dá para saber o que fazer, até quando, onde e o que acontece se não fizer?
-- Compare parágrafo a parágrafo e veja se alguma condição, exceção ou ressalva ficou para trás. Essas não são números e o script não as vê.
 - Procure o que o próprio original deixa sem resposta ou em conflito: duas datas que não batem, um prazo sem ponto de partida, uma etapa que vem antes de outra da qual depende, nenhum contato para dúvidas. Não conserte por conta própria; leve para "Pontos a confirmar".
+- Meça a versão nova do mesmo jeito que mediu o original.
 
 Se alguma meta de medida não for atingida por um bom motivo (um nome oficial comprido, um termo jurídico que precisa ficar), deixe assim e explique. Meta é guia, não camisa de força: não quebre uma frase clara só para baixar a média.
 
@@ -138,7 +136,6 @@ Use sempre esta estrutura, nesta ordem:
 |---|---|---|
 | Média de palavras por frase | | |
 | Frases com mais de 25 palavras | | |
-| Índice de leitura | | |
 | Termos difíceis | | |
 
 ## Pontos a confirmar
@@ -146,7 +143,7 @@ Use sempre esta estrutura, nesta ordem:
 - [só se houver: ambiguidades, informações que faltam, itens retirados, termos técnicos mantidos]
 ```
 
-- A tabela usa os números do script. Sem script, troque a tabela por uma frase dizendo que as medidas não foram calculadas.
+- A tabela usa os números que você contou no passo 2 e no passo 5. Embaixo dela, diga em uma linha como contou (com ferramenta de código ou frase por frase). Se calculou o índice de leitura com código, acrescente a linha dele. Se não deu para contar com segurança, troque a tabela por uma frase dizendo que as medidas não foram calculadas.
 - "Pontos a confirmar" só aparece quando há algo a confirmar. Quando houver, é a parte mais importante da entrega: seja específico sobre o que a pessoa precisa decidir, e cite o trecho do texto a que cada ponto se refere, já que o texto em si não leva marcas.
 - Exemplo ou conta que você acrescentou aparece no texto com a palavra "Exemplo" e é citado em "O que mudou", para a pessoa saber que não veio do original.
 - Se o original veio em arquivo, grave a versão nova também em arquivo, ao lado do original, e mostre o relatório na conversa.
@@ -156,24 +153,24 @@ Use sempre esta estrutura, nesta ordem:
 
 ## Só avaliar
 
-Rode `analisar` e entregue um diagnóstico que caiba em uma tela, em torno de 300 palavras. Quem pede "só me diz o que está ruim" quer saber onde mexer, não um relatório.
+Meça o texto como no passo 2 e entregue um diagnóstico que caiba em uma tela, em torno de 300 palavras. Quem pede "só me diz o que está ruim" quer saber onde mexer, não um relatório.
 
 1. **Veredito em uma frase:** o leitor consegue agir com este texto? O que mais atrapalha?
 2. **Os três a cinco problemas que mais pesam,** em ordem de importância, cada um com um trecho curto do texto e como ficaria. Comece pelo que impede o leitor de agir e só depois trate de estilo. Para achar esses problemas, leia o texto no lugar de quem recebe e veja se ele responde: o que eu faço? até quando? onde e como? o que levo? e se eu não puder nesse dia ou horário? como sei se isso vale para mim? o que acontece se eu não fizer? a quem pergunto? Confira também se as datas fazem sentido entre si, ou se uma etapa depende de algo que só acontece depois.
-3. **Medidas** do script em uma linha ou em uma tabela de três ou quatro linhas.
+3. **Medidas** em uma linha ou em uma tabela de três ou quatro linhas.
 4. **Oferta** de reescrever, em uma frase.
 
-Não liste todos os achados do script nem acrescente outras seções: escolha o que muda a vida do leitor.
+Não liste tudo o que encontrou nem acrescente outras seções: escolha o que muda a vida do leitor.
 
 ## Escrever do zero
 
-Use as mesmas técnicas desde o rascunho. Comece pelas três perguntas do passo 1 e monte o texto na ordem: o que é, o que fazer, até quando, como, o que acontece depois, onde tirar dúvidas. Não invente dados que o usuário não forneceu. Siga a regra do texto pronto para uso: `[INFORMAR: ...]` só para o dado sem o qual o leitor não consegue agir; o que seria útil mas não é indispensável fica fora do texto e vira sugestão na resposta. No fim, rode `analisar` e ajuste.
+Use as mesmas técnicas desde o rascunho. Comece pelas três perguntas do passo 1 e monte o texto na ordem: o que é, o que fazer, até quando, como, o que acontece depois, onde tirar dúvidas. Não invente dados que o usuário não forneceu. Siga a regra do texto pronto para uso: `[INFORMAR: ...]` só para o dado sem o qual o leitor não consegue agir; o que seria útil mas não é indispensável fica fora do texto e vira sugestão na resposta. No fim, meça como no passo 2 e ajuste.
 
 Entregue o texto e, depois dele, uma nota curta: o que você supôs, o que falta e as medidas em uma linha. Se o usuário pediu o texto para mais de um lugar (cartaz e grupo de mensagens, por exemplo), entregue uma versão para cada um.
 
 ## Arquivos desta skill
 
-- `scripts/medir_texto.py`: mede um texto (`analisar`) e confere uma reescrita (`comparar`). Com `--formato json` devolve os dados completos.
-- `scripts/glossario.json`: termos difíceis e sugestões de troca usados pelo script. Pode ser ampliado com os jargões da organização do usuário.
+- `references/medidas.md`: como contar frases e palavras, as metas, o índice de leitura e o roteiro de conferência de fidelidade, com os formatos que enganam.
+- `references/glossario.md`: termos difíceis e a troca sugerida para cada um. Pode ser ampliado com os jargões da organização do usuário.
 - `references/tecnicas.md`: as 18 técnicas do artigo 5º da lei, com exemplos de antes e depois e os casos difíceis de fidelidade.
 - `references/exemplo-completo.md`: uma reescrita inteira, do ofício original à entrega no formato acima.
