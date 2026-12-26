@@ -58,7 +58,7 @@ O plugin não coleta, não guarda e não envia nenhum dado. Os textos que você 
 - **A versão nova mudou ou perdeu um dado.** Diga qual ("o prazo de 30 dias sumiu") e peça para conferir de novo contra o original. Depois, relate o caso na página do projeto, para a skill melhorar.
 - **O texto ficou informal demais para o seu órgão.** Diga o tratamento que prefere ("use o senhor, a senhora") ou mostre um trecho do seu guia de estilo.
 
-Dúvidas, erros e relatos de segurança: [página de relatos do projeto](https://github.com/cacongithub/linguagem-simples/issues).
+Dúvidas, erros e relatos de segurança: pela página do projeto, indicada na ficha do plugin.
 
 ## Testes
 
@@ -74,6 +74,6 @@ MIT.
 
 A Claude plugin that rewrites and reviews Brazilian Portuguese texts in plain language, following the writing techniques listed in Article 5 of Brazilian Federal Law 15.263/2025 (National Plain Language Policy).
 
-It is made of text only: one skill with its writing techniques, a glossary of hard terms with plainer alternatives, readability targets, and a step-by-step fidelity checklist. The checklist has Claude confirm that every amount, deadline, number and contact from the original text is still present in the rewrite, and that nothing was added.
+It is made of text only: one skill with its writing techniques, a glossary of hard terms with plainer alternatives, readability targets, and a fidelity checklist. With the checklist, Claude confirms that every amount, deadline, number and contact from the original text is still present in the rewrite, and that the rewrite brings no new facts.
 
-Privacy: the plugin collects, stores and transmits no data. Support and security reports: [project reports page](https://github.com/cacongithub/linguagem-simples/issues).
+Privacy: the plugin collects, stores and transmits no data. Support and security reports: through the project page listed with the plugin.
