@@ -3,6 +3,7 @@
   "displayName": "Linguagem Simples",
   "version": "1.0.0",
   "description": "Reescreve e avalia textos em português com as técnicas de linguagem simples da Lei 15.263/2025, e confere se valores, datas e prazos do original foram preservados. Plain-language rewriting for Brazilian Portuguese.",
+  "icon": "./.claude-plugin/icon.png",
   "author": {
     "name": "Cleriston"
   },
